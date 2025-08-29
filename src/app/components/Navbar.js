@@ -22,7 +22,7 @@ return (
       </div>
 
       <div className="nav-right">
-        <Link href="/Post"><button className="nav-button">POST</button></Link>
+        <Link href="/"><button className="nav-button">POST</button></Link>
         <Link href="/login"><button className="nav-button">LOGIN</button></Link>
       </div>
     </nav>
